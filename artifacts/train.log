@@ -1,0 +1,17 @@
+train 6386 val 808
+params: 79672
+epoch 01 loss 2.023 val_acc 0.463 (6s)
+epoch 02 loss 1.557 val_acc 0.730 (6s)
+epoch 03 loss 1.079 val_acc 0.707 (6s)
+epoch 04 loss 0.837 val_acc 0.786 (6s)
+epoch 05 loss 0.750 val_acc 0.796 (6s)
+epoch 06 loss 0.678 val_acc 0.917 (5s)
+epoch 07 loss 0.625 val_acc 0.923 (6s)
+epoch 08 loss 0.604 val_acc 0.916 (6s)
+epoch 09 loss 0.566 val_acc 0.929 (6s)
+epoch 10 loss 0.552 val_acc 0.925 (6s)
+epoch 11 loss 0.531 val_acc 0.946 (6s)
+epoch 12 loss 0.517 val_acc 0.954 (6s)
+epoch 13 loss 0.508 val_acc 0.947 (5s)
+epoch 14 loss 0.499 val_acc 0.944 (6s)
+best val acc 0.9542079207920792
